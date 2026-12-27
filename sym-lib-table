@@ -1,0 +1,5 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "easyeda2kicad")(type "KiCad")(uri "${KIPRJMOD}/libs/easyeda2kicad.kicad_sym")(options "")(descr "EasyEDA imported symbols"))
+  (lib (name "AVFC1")(type "KiCad")(uri "${KIPRJMOD}/libs/AVFC1.kicad_sym")(options "")(descr "AV-FC1 custom symbols"))
+)

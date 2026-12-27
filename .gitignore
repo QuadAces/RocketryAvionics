@@ -1,0 +1,18 @@
+# Ignore everything by default
+*
+
+!/.gitignore
+!/BackupImportant.kicad_pro
+!/BackupImportant.kicad_sch
+!/BackupImportant.kicad_pcb
+!/fp-lib-table
+!/sym-lib-table
+
+!/libs/
+!/libs/**
+
+!/datasheetsforreview/
+!/datasheetsforreview/**
+
+!/truthtable.xlsx
+.DS_Store
